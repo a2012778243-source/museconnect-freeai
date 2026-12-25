@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "museconnect": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/adapter/src/index.mjs"],
+      "cwd": "${PLUGIN_ROOT}",
+      "env": {
+        "MUSECONNECT_BASE_URL": "http://127.0.0.1:8080"
+      }
+    }
+  }
+}

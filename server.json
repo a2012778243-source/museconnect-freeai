@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.znc15/museconnect",
+  "title": "MuseConnect",
+  "description": "Manage a self-hosted MuseConnect gateway: accounts, account routing, sessions, files, models and gateway status.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/znc15/MuseConnect",
+  "repository": {
+    "url": "https://github.com/znc15/MuseConnect",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "museconnect-freeai-adapter",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "MUSECONNECT_BASE_URL",
+          "description": "MuseConnect 服务地址，本机默认为 http://127.0.0.1:8080；远程部署时填其 HTTPS 地址。",
+          "format": "string",
+          "isRequired": false,
+          "isSecret": false,
+          "placeholder": "http://127.0.0.1:8080"
+        },
+        {
+          "name": "MUSECONNECT_API_KEY",
+          "description": "MuseConnect 的 ADMIN_TOKEN 或 API_KEYS 中的密钥；在网关控制台「账号管理 / API 密钥」中查看。",
+          "format": "string",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

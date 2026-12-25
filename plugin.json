@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "museconnect",
+  "version": "0.1.0",
+  "description": "Self-hosted Muse gateway MuseConnect: deploy it, connect it as an OpenAI/Anthropic-compatible model gateway, and manage accounts, routing, sessions and files from the chat.",
+  "author": {
+    "name": "MuseConnect community",
+    "url": "https://github.com/znc15/MuseConnect"
+  },
+  "homepage": "https://github.com/znc15/MuseConnect",
+  "repository": "https://github.com/znc15/MuseConnect",
+  "license": "MIT",
+  "keywords": ["muse", "museconnect", "gateway", "llm", "openai-compatible", "anthropic-compatible", "qq", "telegram"]
+}

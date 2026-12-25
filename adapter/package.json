@@ -1,0 +1,19 @@
+{
+  "name": "museconnect-freeai-adapter",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP stdio adapter wrapping the MuseConnect management and OpenAI-compatible APIs.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/znc15/MuseConnect",
+  "bin": {
+    "museconnect-freeai-adapter": "src/index.mjs"
+  },
+  "files": ["src/"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {}
+}
